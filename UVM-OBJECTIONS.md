@@ -1,5 +1,5 @@
 
-##What is an objection mechanism in UVM?
+## What is an objection mechanism in UVM?
 
 Objection mechanism is a UVM strategy used to decide the end of test. There are number of zero time consuming phases before and after the run_phase. The run_phase is the only time consuming phase which is run in parallel for all the components. With that being said, run_phases  of different components complete at different time and there comes a need to track the end of run phases of different components to finally end the test. This need of tracking the end of run_phases of different components. And this is done using the uvm_objections.
 
