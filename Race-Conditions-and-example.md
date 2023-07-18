@@ -7,3 +7,5 @@ A race condition occurs when two or more threads are using the same resources. T
 => This race condition occurs when one thread is waiting for triggering an event using @(event) syntax and at the same time event is triggered from another thread. This race condition could be avoided by using wait statement and triggered method like wait(event.triggered);
 
 Please refer clocking block, program block, SV regions and events for more details.
+
+[[link to article:](https://verificationacademy.com/forums/uvm/what-difference-between-uvmconfigdb-and-uvmresourcedb)](https://verificationacademy.com/forums/uvm/what-difference-between-uvmconfigdb-and-uvmresourcedb)
